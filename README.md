@@ -133,6 +133,8 @@ kallkulator/
 │   └── main.dart          # Entry point, konfigurasi bangun (shapes), kalkulasi, UI, riwayat, & tema
 ├── test/
 │   └── widget_test.dart   # Pengujian widget Flutter
+├── lisensi/
+│   └── LICENSE.md         # Teks lengkap lisensi MIT
 ├── pubspec.yaml           # Metadata proyek, versi SDK Dart, dan dependensi
 ├── analysis_options.yaml  # Aturan linter (flutter_lints)
 └── README.md              # Dokumentasi proyek
@@ -209,4 +211,4 @@ Kontribusi dari developer lain sangat terbuka. Ikuti langkah berikut untuk berko
 
 ## Lisensi
 
-Proyek ini menggunakan lisensi **MIT** (sesuaikan atau tambahkan file `LICENSE` di root repositori apabila ingin mempublikasikan lisensi secara eksplisit).
+Proyek ini menggunakan lisensi **MIT**. Teks lengkap lisensi tersedia di [`lisensi/LICENSE.md`](lisensi/LICENSE.md).
